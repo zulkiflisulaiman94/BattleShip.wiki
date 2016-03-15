@@ -33,12 +33,16 @@ Description: The image for the cross-icon in-game
 
 #Audio#
 
-Bomb Explode
-bombexplode.wav
+Bomb Explode  
+
+bombexplode.wav  
+
 Link: (https://github.com/zulkiflisulaiman94/BattleShip/blob/add-assests/Assets/bombexplode.wav)
 
-Explosion
-explosion1.wav
+Explosion  
+
+explosion1.wav  
+
 Link: (https://github.com/zulkiflisulaiman94/BattleShip/blob/add-assests/Assets/explosion1.wav)
 
 
