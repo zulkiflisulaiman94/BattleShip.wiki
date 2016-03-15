@@ -1,7 +1,7 @@
 #Assets#
 
 #Images#
-Battleship image 1
+##Battleship image 1
 ![](https://github.com/zulkiflisulaiman94/BattleShip/blob/add-assests/Assets/battleship.png)
 Description: clear Battleship image.
 
